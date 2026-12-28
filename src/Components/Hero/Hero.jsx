@@ -6,7 +6,7 @@ import Button from '../Button/Button'
 const Hero = () => {
   return (
     <section>
-      <div className='max-w-360 mx-auto px-5 md:px-10 flex md:flex-row flex-col items-center justify-between min-h-[85vh] gap-10 py-10'>
+      <div className='max-w-360 mx-auto px-5 md:px-10 flex md:flex-row flex-col items-center justify-between min-h-[85vh] gap-10 py-10 mt-20'>
 
         {/* Hero Content */}
         <div className="w-full md:w-1/2">
@@ -32,7 +32,7 @@ const Hero = () => {
           <img
             src={Grocery}
             alt="Fresh groceries"
-            className='w-full max-w-125 object-contain'
+            className='w-full max-w-165 object-contain'
           />
         </div>
 

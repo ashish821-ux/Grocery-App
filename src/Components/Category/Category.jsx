@@ -1,0 +1,73 @@
+import React from 'react'
+import Heading  from '../Heading/Heading'
+import FruitsCat from '../../Assets/fruits-and-veggies.png'
+import Dairy from '../../Assets/dairy-and-eggs.png'
+import Meat from '../../Assets/meat-and-seafood.png'
+import Button from '../Button/Button'
+
+
+const Category = () => {
+
+  const renderCards = category.map(card=>{
+    return (
+
+      // card
+      <div className='flex-1'>
+
+        {/* card Image */}
+        <div className='relative w-full min-h-[30vh] -mb-10'>
+          <img src={card.image} alt="" className='absolute bottom-0 z-0' />
+        </div>
+
+        {/* Card Content */}
+        <div className=' p-8 pt-17 bg-zinc-100 rounded-xl'>
+          <h3 className='text-zinc-800 text-3xl font-bold'>{card.title}</h3>
+          <p className='text-zinc-600 mt-3 mb-9'>{card.description}</p>
+          <Button content = 'See All' />
+        </div>
+      </div>
+    )
+  })
+
+  return (
+    
+    <section className='max-w-350 mx-auto px-10 py-10 '>
+      <div className='py-10'>
+        <Heading  highlight = "Shop" heading = "by Category" />
+
+        {/* Category Cards */}
+        <div className='gap-10 md:flex md:mt-15 '>{renderCards}</div>
+        
+
+      </div>
+      
+    </section>
+  )
+}
+
+export default Category
+
+
+const category = [
+  {
+    id: 1,
+    title: "Fruits & Veggies",
+    description: "Fresh, Organic produce sourced daily from local farms. Explore a wide range of seasonal fruits and crisp vegetables.",
+    image: FruitsCat
+  },
+
+  {
+    id: 2,
+    title: 'Dairy & Eggs',
+    description: "Wholesome dairy products and free-range eggs. From creamy milk and yogurt to artisanal cheeses.",
+    image: Dairy
+  },
+
+  {
+    id: 3,
+    title: 'Meat & SeaFood',
+    description: "High-quality, responsibly sourced meat and seafood. Choose from fresh cuts, marinated options, and more. ",
+    image: Meat
+  }
+
+]
