@@ -12,7 +12,7 @@ const Category = () => {
     return (
 
       // card
-      <div className='flex-1'>
+      <div className='flex-1 ' key={card.id}>
 
         {/* card Image */}
         <div className='relative w-full min-h-[30vh] -mb-10'>
