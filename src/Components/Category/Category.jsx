@@ -32,11 +32,11 @@ const Category = () => {
   return (
     
     <section className='max-w-350 mx-auto px-10 py-10 '>
-      <div className='py-10'>
+      <div className='py-20'>
         <Heading  highlight = "Shop" heading = "by Category" />
 
         {/* Category Cards */}
-        <div className='gap-10 md:flex md:mt-15 '>{renderCards}</div>
+        <div className='flex flex-col md:gap-10 gap-15 md:flex-row md:mt-15 mt-9'>{renderCards}</div>
         
 
       </div>

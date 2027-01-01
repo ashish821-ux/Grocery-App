@@ -7,7 +7,7 @@ const Values = () => {
 
   const leftcontent = value.slice(0,2).map(items=>{
     return (
-      <div className='flex md:flex-row-reverse gap-5'>
+      <div key={items.id} className='flex md:flex-row-reverse gap-5'>
         <div className='items-center flex'>
           <span className='w-14 h-14 flex justify-center items-center text-white text-3xl rounded-full bg-linear-to-b from-lime-400 to-green-600'>{items.icon}</span>
           </div>
@@ -21,7 +21,7 @@ const Values = () => {
 
     const rightcontent = value.slice(2).map(items=>{
     return (
-      <div className='flex gap-5'>
+      <div key={items.id} className='flex gap-5'>
         <div className='flex items-center'>
           <span className='w-14 h-14 flex justify-center items-center text-white text-3xl rounded-full bg-linear-to-b from-lime-400 to-green-600'>{items.icon}</span>
           </div>
@@ -35,11 +35,11 @@ const Values = () => {
 
   return (
     <section >
-      <div className='max-w-360 mx-auto px-10 py-20'>
+      <div className='max-w-360 mx-auto px-10 py-20 '>
 
         <Heading  highlight= "Our"  heading = "Value"/>
 
-        <div className='flex flex-col md:flex-row mt-15 gap-18'>
+        <div className='flex flex-col md:flex-row mt-15 gap-18 md:gap-3'>
           {/* Left Content */}
           <div className='flex flex-col md:justify-between md:min-h-100 gap-18'>{leftcontent}</div>
 
